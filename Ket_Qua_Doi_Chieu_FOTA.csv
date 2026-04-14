@@ -1,0 +1,501 @@
+﻿Feedback_ID,Review_Text,Bug_Category,Dự đoán của AI
+FB_TEST_5000,Up xong là viết trên màn hình bị chậm (delay),S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5001,Sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5002,Máy chạy chậm chạp như rùa bò,Performance_Lag,Performance_Lag
+FB_TEST_5003,Ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5004,Up xong là camera góc rộng bị lỗi màu sắc,Camera,Camera
+FB_TEST_5005,Không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5006,Up xong là máy chạy chậm chạp như rùa bò,Performance_Lag,Performance_Lag
+FB_TEST_5007,Up xong là máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5008,Up xong là mất tiếng hoàn toàn khi chơi game,Audio_Sound,Battery_Heat
+FB_TEST_5009,Up xong là nhiệt độ báo quá cao phải dừng sạc,Battery_Heat,Battery_Heat
+FB_TEST_5010,Nhiệt độ báo quá cao phải dừng sạc,Battery_Heat,Performance_Lag
+FB_TEST_5011,"Sóng 4G chán quá, lúc hiện lúc mất",Network/Connectivity,Network/Connectivity
+FB_TEST_5012,Up xong là camera góc rộng bị lỗi màu sắc,Camera,Camera
+FB_TEST_5013,Up xong là lỗi font chữ tiếng việt ở thanh thông báo,System/UI,System/UI
+FB_TEST_5014,Máy chạy chậm chạp như rùa bò,Performance_Lag,Performance_Lag
+FB_TEST_5015,Tại sao máy ở màn hình khởi động lâu thế?,Performance_Lag,System/UI
+FB_TEST_5016,Loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5017,Up xong là màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5018,Up xong là cắm tai nghe vào máy không nhận diện được,Audio_Sound,Network/Connectivity
+FB_TEST_5019,Up xong là loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5020,Tại sao máy ở màn hình khởi động lâu thế?,Performance_Lag,System/UI
+FB_TEST_5021,Nút bấm trên bút không hoạt động,S-Pen_Accessories,Ambiguous_General
+FB_TEST_5022,Màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5023,Mở app camera mất tận 5 giây,Performance_Lag,System_Apps
+FB_TEST_5024,Samsung nên xem lại bản cập nhật này,Ambiguous_General,Ambiguous_General
+FB_TEST_5025,"Up xong là sóng 4g chán quá, lúc hiện lúc mất",Network/Connectivity,Network/Connectivity
+FB_TEST_5026,Sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5027,Mất tiếng hoàn toàn khi chơi game,Audio_Sound,Performance_Lag
+FB_TEST_5028,Máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5029,Cắm tai nghe vào máy không nhận diện được,Audio_Sound,Network/Connectivity
+FB_TEST_5030,Giao diện One UI mới này giật quá,System/UI,System/UI
+FB_TEST_5031,Cắm tai nghe vào máy không nhận diện được,Audio_Sound,Network/Connectivity
+FB_TEST_5032,Máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5033,Up xong là samsung nên xem lại bản cập nhật này,Ambiguous_General,Battery_Heat
+FB_TEST_5034,Up xong là nhiệt độ báo quá cao phải dừng sạc,Battery_Heat,Battery_Heat
+FB_TEST_5035,Cắm tai nghe vào máy không nhận diện được,Audio_Sound,Network/Connectivity
+FB_TEST_5036,Loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5037,Sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5038,Up xong là lỗi font chữ tiếng việt ở thanh thông báo,System/UI,System/UI
+FB_TEST_5039,Màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5040,Máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5041,Up xong là quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5042,Up xong là danh bạ bị trắng xóa không hiện tên,System_Apps,System_Apps
+FB_TEST_5043,Up xong là nhiệt độ báo quá cao phải dừng sạc,Battery_Heat,Battery_Heat
+FB_TEST_5044,"Pin trâu, máy mát, rất đáng để lên",Ambiguous_General,Battery_Heat
+FB_TEST_5045,Không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5046,Up xong là mất tiếng hoàn toàn khi chơi game,Audio_Sound,Battery_Heat
+FB_TEST_5047,Up xong là vào app tin nhắn là bị văng ra,System_Apps,System_Apps
+FB_TEST_5048,Loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5049,"Sóng 4G chán quá, lúc hiện lúc mất",Network/Connectivity,Network/Connectivity
+FB_TEST_5050,Up xong là mất tiếng hoàn toàn khi chơi game,Audio_Sound,Battery_Heat
+FB_TEST_5051,Up xong là bút s pen không sạc được pin,S-Pen_Accessories,Battery_Heat
+FB_TEST_5052,Up xong là máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5053,Up xong là nút bấm trên bút không hoạt động,S-Pen_Accessories,Ambiguous_General
+FB_TEST_5054,Up xong là bút s pen không sạc được pin,S-Pen_Accessories,Battery_Heat
+FB_TEST_5055,Loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5056,Đồng hồ không báo thức đúng giờ,System_Apps,System_Apps
+FB_TEST_5057,Up xong là sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5058,Up xong là máy chạy chậm chạp như rùa bò,Performance_Lag,Performance_Lag
+FB_TEST_5059,Quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5060,Viết trên màn hình bị chậm (delay),S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5061,Up xong là vào app tin nhắn là bị văng ra,System_Apps,System_Apps
+FB_TEST_5062,Up xong là nhiệt độ báo quá cao phải dừng sạc,Battery_Heat,Battery_Heat
+FB_TEST_5063,Nút bấm trên bút không hoạt động,S-Pen_Accessories,Ambiguous_General
+FB_TEST_5064,Bút S Pen không sạc được pin,S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5065,Sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5066,Up xong là camera góc rộng bị lỗi màu sắc,Camera,Camera
+FB_TEST_5067,Up xong là mở app camera mất tận 5 giây,Performance_Lag,System_Apps
+FB_TEST_5068,Giao diện One UI mới này giật quá,System/UI,System/UI
+FB_TEST_5069,Máy chạy chậm chạp như rùa bò,Performance_Lag,Performance_Lag
+FB_TEST_5070,Up xong là nút bấm trên bút không hoạt động,S-Pen_Accessories,Ambiguous_General
+FB_TEST_5071,Sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5072,Ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5073,Up xong là màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5074,Mất tiếng hoàn toàn khi chơi game,Audio_Sound,Performance_Lag
+FB_TEST_5075,Up xong là nhiệt độ báo quá cao phải dừng sạc,Battery_Heat,Battery_Heat
+FB_TEST_5076,Up xong là danh bạ bị trắng xóa không hiện tên,System_Apps,System_Apps
+FB_TEST_5077,Up xong là màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5078,Up xong là mất tiếng hoàn toàn khi chơi game,Audio_Sound,Battery_Heat
+FB_TEST_5079,Up xong là cắm tai nghe vào máy không nhận diện được,Audio_Sound,Network/Connectivity
+FB_TEST_5080,Vào app Tin nhắn là bị văng ra,System_Apps,System_Apps
+FB_TEST_5081,Up xong là sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5082,Vào app Tin nhắn là bị văng ra,System_Apps,System_Apps
+FB_TEST_5083,Ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5084,Mở app camera mất tận 5 giây,Performance_Lag,System_Apps
+FB_TEST_5085,Ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5086,Up xong là máy chạy chậm chạp như rùa bò,Performance_Lag,Performance_Lag
+FB_TEST_5087,Mở app camera mất tận 5 giây,Performance_Lag,System_Apps
+FB_TEST_5088,Up xong là màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5089,Up xong là ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5090,Up xong là viết trên màn hình bị chậm (delay),S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5091,Up xong là không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5092,Up xong là máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5093,Up xong là không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5094,"Up xong là pin trâu, máy mát, rất đáng để lên",Ambiguous_General,Battery_Heat
+FB_TEST_5095,Up xong là nút bấm trên bút không hoạt động,S-Pen_Accessories,Ambiguous_General
+FB_TEST_5096,Danh bạ bị trắng xóa không hiện tên,System_Apps,System_Apps
+FB_TEST_5097,Up xong là sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5098,Up xong là ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5099,Giao diện One UI mới này giật quá,System/UI,System/UI
+FB_TEST_5100,Up xong là cắm tai nghe vào máy không nhận diện được,Audio_Sound,Network/Connectivity
+FB_TEST_5101,Màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5102,Samsung nên xem lại bản cập nhật này,Ambiguous_General,Ambiguous_General
+FB_TEST_5103,Máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5104,Tại sao máy ở màn hình khởi động lâu thế?,Performance_Lag,System/UI
+FB_TEST_5105,Up xong là đồng hồ không báo thức đúng giờ,System_Apps,System_Apps
+FB_TEST_5106,"Up xong là sóng 4g chán quá, lúc hiện lúc mất",Network/Connectivity,Network/Connectivity
+FB_TEST_5107,Màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5108,Lỗi font chữ tiếng Việt ở thanh thông báo,System/UI,System/UI
+FB_TEST_5109,Up xong là loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5110,Giao diện One UI mới này giật quá,System/UI,System/UI
+FB_TEST_5111,Up xong là viết trên màn hình bị chậm (delay),S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5112,Up xong là đang dùng thì máy tự khởi động lại,Performance_Lag,Network/Connectivity
+FB_TEST_5113,Up xong là màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5114,Mất tiếng hoàn toàn khi chơi game,Audio_Sound,Performance_Lag
+FB_TEST_5115,Mất tiếng hoàn toàn khi chơi game,Audio_Sound,Performance_Lag
+FB_TEST_5116,Bút S Pen không sạc được pin,S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5117,Danh bạ bị trắng xóa không hiện tên,System_Apps,System_Apps
+FB_TEST_5118,Loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5119,Viết trên màn hình bị chậm (delay),S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5120,Mất tiếng hoàn toàn khi chơi game,Audio_Sound,Performance_Lag
+FB_TEST_5121,Đang dùng thì máy tự khởi động lại,Performance_Lag,System/UI
+FB_TEST_5122,Up xong là không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5123,Tại sao máy ở màn hình khởi động lâu thế?,Performance_Lag,System/UI
+FB_TEST_5124,Dùng cực kỳ ức chế sau khi up firmware,Ambiguous_General,Network/Connectivity
+FB_TEST_5125,Up xong là lỗi font chữ tiếng việt ở thanh thông báo,System/UI,System/UI
+FB_TEST_5126,Máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5127,Up xong là đồng hồ không báo thức đúng giờ,System_Apps,System_Apps
+FB_TEST_5128,Giao diện One UI mới này giật quá,System/UI,System/UI
+FB_TEST_5129,Up xong là danh bạ bị trắng xóa không hiện tên,System_Apps,System_Apps
+FB_TEST_5130,Màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5131,Bút S Pen không sạc được pin,S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5132,Đồng hồ không báo thức đúng giờ,System_Apps,System_Apps
+FB_TEST_5133,Up xong là máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5134,Không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5135,Up xong là samsung nên xem lại bản cập nhật này,Ambiguous_General,Battery_Heat
+FB_TEST_5136,"Up xong là sóng 4g chán quá, lúc hiện lúc mất",Network/Connectivity,Network/Connectivity
+FB_TEST_5137,Up xong là mở app camera mất tận 5 giây,Performance_Lag,System_Apps
+FB_TEST_5138,Sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5139,Bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5140,Bút S Pen không sạc được pin,S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5141,Up xong là nhiệt độ báo quá cao phải dừng sạc,Battery_Heat,Battery_Heat
+FB_TEST_5142,Sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5143,Máy chạy chậm chạp như rùa bò,Performance_Lag,Performance_Lag
+FB_TEST_5144,Up xong là nhiệt độ báo quá cao phải dừng sạc,Battery_Heat,Battery_Heat
+FB_TEST_5145,Up xong là bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5146,Up xong là mất tiếng hoàn toàn khi chơi game,Audio_Sound,Battery_Heat
+FB_TEST_5147,"Up xong là sóng 4g chán quá, lúc hiện lúc mất",Network/Connectivity,Network/Connectivity
+FB_TEST_5148,Quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5149,Up xong là đồng hồ không báo thức đúng giờ,System_Apps,System_Apps
+FB_TEST_5150,Nhiệt độ báo quá cao phải dừng sạc,Battery_Heat,Performance_Lag
+FB_TEST_5151,Up xong là bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5152,Up xong là không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5153,Up xong là quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5154,Vào app Tin nhắn là bị văng ra,System_Apps,System_Apps
+FB_TEST_5155,Up xong là bút s pen không sạc được pin,S-Pen_Accessories,Battery_Heat
+FB_TEST_5156,Up xong là sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5157,Up xong là đang dùng thì máy tự khởi động lại,Performance_Lag,Network/Connectivity
+FB_TEST_5158,Vào app Tin nhắn là bị văng ra,System_Apps,System_Apps
+FB_TEST_5159,Sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5160,Nhiệt độ báo quá cao phải dừng sạc,Battery_Heat,Performance_Lag
+FB_TEST_5161,Up xong là viết trên màn hình bị chậm (delay),S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5162,Cắm tai nghe vào máy không nhận diện được,Audio_Sound,Network/Connectivity
+FB_TEST_5163,Tại sao máy ở màn hình khởi động lâu thế?,Performance_Lag,System/UI
+FB_TEST_5164,Lỗi font chữ tiếng Việt ở thanh thông báo,System/UI,System/UI
+FB_TEST_5165,Samsung nên xem lại bản cập nhật này,Ambiguous_General,Ambiguous_General
+FB_TEST_5166,Up xong là camera góc rộng bị lỗi màu sắc,Camera,Camera
+FB_TEST_5167,Loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5168,Viết trên màn hình bị chậm (delay),S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5169,Máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5170,Up xong là cắm tai nghe vào máy không nhận diện được,Audio_Sound,Network/Connectivity
+FB_TEST_5171,Up xong là đồng hồ không báo thức đúng giờ,System_Apps,System_Apps
+FB_TEST_5172,Sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5173,Máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5174,Up xong là đang dùng thì máy tự khởi động lại,Performance_Lag,Network/Connectivity
+FB_TEST_5175,"Up xong là pin trâu, máy mát, rất đáng để lên",Ambiguous_General,Battery_Heat
+FB_TEST_5176,Mở app camera mất tận 5 giây,Performance_Lag,System_Apps
+FB_TEST_5177,Up xong là camera góc rộng bị lỗi màu sắc,Camera,Camera
+FB_TEST_5178,Up xong là bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5179,Up xong là máy chạy chậm chạp như rùa bò,Performance_Lag,Performance_Lag
+FB_TEST_5180,Up xong là mất tiếng hoàn toàn khi chơi game,Audio_Sound,Battery_Heat
+FB_TEST_5181,Up xong là tại sao máy ở màn hình khởi động lâu thế?,Performance_Lag,System/UI
+FB_TEST_5182,Up xong là nút bấm trên bút không hoạt động,S-Pen_Accessories,Ambiguous_General
+FB_TEST_5183,Loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5184,Up xong là sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5185,Đang dùng thì máy tự khởi động lại,Performance_Lag,System/UI
+FB_TEST_5186,Up xong là không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5187,Viết trên màn hình bị chậm (delay),S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5188,Up xong là nhiệt độ báo quá cao phải dừng sạc,Battery_Heat,Battery_Heat
+FB_TEST_5189,Up xong là viết trên màn hình bị chậm (delay),S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5190,Máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5191,Viết trên màn hình bị chậm (delay),S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5192,Up xong là ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5193,Up xong là samsung nên xem lại bản cập nhật này,Ambiguous_General,Battery_Heat
+FB_TEST_5194,Không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5195,Giao diện One UI mới này giật quá,System/UI,System/UI
+FB_TEST_5196,Mở app camera mất tận 5 giây,Performance_Lag,System_Apps
+FB_TEST_5197,Vào app Tin nhắn là bị văng ra,System_Apps,System_Apps
+FB_TEST_5198,Giao diện One UI mới này giật quá,System/UI,System/UI
+FB_TEST_5199,"Sóng 4G chán quá, lúc hiện lúc mất",Network/Connectivity,Network/Connectivity
+FB_TEST_5200,Bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5201,Loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5202,Up xong là sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5203,Mở app camera mất tận 5 giây,Performance_Lag,System_Apps
+FB_TEST_5204,Bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5205,Máy chạy chậm chạp như rùa bò,Performance_Lag,Performance_Lag
+FB_TEST_5206,Mất tiếng hoàn toàn khi chơi game,Audio_Sound,Performance_Lag
+FB_TEST_5207,Camera góc rộng bị lỗi màu sắc,Camera,Camera
+FB_TEST_5208,Up xong là danh bạ bị trắng xóa không hiện tên,System_Apps,System_Apps
+FB_TEST_5209,Up xong là máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5210,Up xong là sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5211,Bút S Pen không sạc được pin,S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5212,Cắm tai nghe vào máy không nhận diện được,Audio_Sound,Network/Connectivity
+FB_TEST_5213,Up xong là màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5214,Up xong là sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5215,Mất tiếng hoàn toàn khi chơi game,Audio_Sound,Performance_Lag
+FB_TEST_5216,Up xong là ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5217,Lỗi font chữ tiếng Việt ở thanh thông báo,System/UI,System/UI
+FB_TEST_5218,Mất tiếng hoàn toàn khi chơi game,Audio_Sound,Performance_Lag
+FB_TEST_5219,Up xong là viết trên màn hình bị chậm (delay),S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5220,Up xong là đồng hồ không báo thức đúng giờ,System_Apps,System_Apps
+FB_TEST_5221,Danh bạ bị trắng xóa không hiện tên,System_Apps,System_Apps
+FB_TEST_5222,Up xong là mở app camera mất tận 5 giây,Performance_Lag,System_Apps
+FB_TEST_5223,"Pin trâu, máy mát, rất đáng để lên",Ambiguous_General,Battery_Heat
+FB_TEST_5224,Up xong là mất tiếng hoàn toàn khi chơi game,Audio_Sound,Battery_Heat
+FB_TEST_5225,Mở app camera mất tận 5 giây,Performance_Lag,System_Apps
+FB_TEST_5226,Up xong là màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5227,Ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5228,Giao diện One UI mới này giật quá,System/UI,System/UI
+FB_TEST_5229,Loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5230,Up xong là đồng hồ không báo thức đúng giờ,System_Apps,System_Apps
+FB_TEST_5231,Up xong là sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5232,Up xong là quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5233,Vào app Tin nhắn là bị văng ra,System_Apps,System_Apps
+FB_TEST_5234,Up xong là dùng cực kỳ ức chế sau khi up firmware,Ambiguous_General,Network/Connectivity
+FB_TEST_5235,Camera góc rộng bị lỗi màu sắc,Camera,Camera
+FB_TEST_5236,"Up xong là pin trâu, máy mát, rất đáng để lên",Ambiguous_General,Battery_Heat
+FB_TEST_5237,Up xong là giao diện one ui mới này giật quá,System/UI,System/UI
+FB_TEST_5238,Bút S Pen không sạc được pin,S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5239,Cắm tai nghe vào máy không nhận diện được,Audio_Sound,Network/Connectivity
+FB_TEST_5240,Up xong là mất tiếng hoàn toàn khi chơi game,Audio_Sound,Battery_Heat
+FB_TEST_5241,Ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5242,Up xong là mất tiếng hoàn toàn khi chơi game,Audio_Sound,Battery_Heat
+FB_TEST_5243,Up xong là cắm tai nghe vào máy không nhận diện được,Audio_Sound,Network/Connectivity
+FB_TEST_5244,Đồng hồ không báo thức đúng giờ,System_Apps,System_Apps
+FB_TEST_5245,Up xong là đồng hồ không báo thức đúng giờ,System_Apps,System_Apps
+FB_TEST_5246,Up xong là bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5247,Up xong là vào app tin nhắn là bị văng ra,System_Apps,System_Apps
+FB_TEST_5248,Bút S Pen không sạc được pin,S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5249,Nút bấm trên bút không hoạt động,S-Pen_Accessories,Ambiguous_General
+FB_TEST_5250,Ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5251,Up xong là mở app camera mất tận 5 giây,Performance_Lag,System_Apps
+FB_TEST_5252,Up xong là danh bạ bị trắng xóa không hiện tên,System_Apps,System_Apps
+FB_TEST_5253,Up xong là lỗi font chữ tiếng việt ở thanh thông báo,System/UI,System/UI
+FB_TEST_5254,Up xong là không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5255,Up xong là dùng cực kỳ ức chế sau khi up firmware,Ambiguous_General,Network/Connectivity
+FB_TEST_5256,Ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5257,Up xong là đang dùng thì máy tự khởi động lại,Performance_Lag,Network/Connectivity
+FB_TEST_5258,Up xong là vào app tin nhắn là bị văng ra,System_Apps,System_Apps
+FB_TEST_5259,Up xong là đang dùng thì máy tự khởi động lại,Performance_Lag,Network/Connectivity
+FB_TEST_5260,Máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5261,Vào app Tin nhắn là bị văng ra,System_Apps,System_Apps
+FB_TEST_5262,Up xong là ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5263,Up xong là bút s pen không sạc được pin,S-Pen_Accessories,Battery_Heat
+FB_TEST_5264,Up xong là quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5265,Đang dùng thì máy tự khởi động lại,Performance_Lag,System/UI
+FB_TEST_5266,Ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5267,Màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5268,Up xong là camera góc rộng bị lỗi màu sắc,Camera,Camera
+FB_TEST_5269,Quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5270,Up xong là nhiệt độ báo quá cao phải dừng sạc,Battery_Heat,Battery_Heat
+FB_TEST_5271,"Pin trâu, máy mát, rất đáng để lên",Ambiguous_General,Battery_Heat
+FB_TEST_5272,Up xong là đang dùng thì máy tự khởi động lại,Performance_Lag,Network/Connectivity
+FB_TEST_5273,"Up xong là pin trâu, máy mát, rất đáng để lên",Ambiguous_General,Battery_Heat
+FB_TEST_5274,Lỗi font chữ tiếng Việt ở thanh thông báo,System/UI,System/UI
+FB_TEST_5275,Up xong là đồng hồ không báo thức đúng giờ,System_Apps,System_Apps
+FB_TEST_5276,Up xong là đồng hồ không báo thức đúng giờ,System_Apps,System_Apps
+FB_TEST_5277,Mở app camera mất tận 5 giây,Performance_Lag,System_Apps
+FB_TEST_5278,Up xong là viết trên màn hình bị chậm (delay),S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5279,Up xong là tại sao máy ở màn hình khởi động lâu thế?,Performance_Lag,System/UI
+FB_TEST_5280,Không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5281,Up xong là ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5282,Up xong là cắm tai nghe vào máy không nhận diện được,Audio_Sound,Network/Connectivity
+FB_TEST_5283,Dùng cực kỳ ức chế sau khi up firmware,Ambiguous_General,Network/Connectivity
+FB_TEST_5284,Quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5285,Bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5286,Nhiệt độ báo quá cao phải dừng sạc,Battery_Heat,Performance_Lag
+FB_TEST_5287,Up xong là bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5288,Up xong là loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5289,"Up xong là sóng 4g chán quá, lúc hiện lúc mất",Network/Connectivity,Network/Connectivity
+FB_TEST_5290,Up xong là camera góc rộng bị lỗi màu sắc,Camera,Camera
+FB_TEST_5291,Up xong là cắm tai nghe vào máy không nhận diện được,Audio_Sound,Network/Connectivity
+FB_TEST_5292,Up xong là bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5293,Up xong là samsung nên xem lại bản cập nhật này,Ambiguous_General,Battery_Heat
+FB_TEST_5294,Up xong là danh bạ bị trắng xóa không hiện tên,System_Apps,System_Apps
+FB_TEST_5295,Up xong là quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5296,Danh bạ bị trắng xóa không hiện tên,System_Apps,System_Apps
+FB_TEST_5297,Bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5298,Viết trên màn hình bị chậm (delay),S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5299,Mất tiếng hoàn toàn khi chơi game,Audio_Sound,Performance_Lag
+FB_TEST_5300,Samsung nên xem lại bản cập nhật này,Ambiguous_General,Ambiguous_General
+FB_TEST_5301,Lỗi font chữ tiếng Việt ở thanh thông báo,System/UI,System/UI
+FB_TEST_5302,Tại sao máy ở màn hình khởi động lâu thế?,Performance_Lag,System/UI
+FB_TEST_5303,Mở app camera mất tận 5 giây,Performance_Lag,System_Apps
+FB_TEST_5304,"Up xong là sóng 4g chán quá, lúc hiện lúc mất",Network/Connectivity,Network/Connectivity
+FB_TEST_5305,Đang dùng thì máy tự khởi động lại,Performance_Lag,System/UI
+FB_TEST_5306,Up xong là sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5307,"Up xong là sóng 4g chán quá, lúc hiện lúc mất",Network/Connectivity,Network/Connectivity
+FB_TEST_5308,"Up xong là pin trâu, máy mát, rất đáng để lên",Ambiguous_General,Battery_Heat
+FB_TEST_5309,Mở app camera mất tận 5 giây,Performance_Lag,System_Apps
+FB_TEST_5310,Up xong là sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5311,Đồng hồ không báo thức đúng giờ,System_Apps,System_Apps
+FB_TEST_5312,Mở app camera mất tận 5 giây,Performance_Lag,System_Apps
+FB_TEST_5313,Up xong là giao diện one ui mới này giật quá,System/UI,System/UI
+FB_TEST_5314,Danh bạ bị trắng xóa không hiện tên,System_Apps,System_Apps
+FB_TEST_5315,Nút bấm trên bút không hoạt động,S-Pen_Accessories,Ambiguous_General
+FB_TEST_5316,Up xong là danh bạ bị trắng xóa không hiện tên,System_Apps,System_Apps
+FB_TEST_5317,Up xong là ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5318,Quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5319,Đang dùng thì máy tự khởi động lại,Performance_Lag,System/UI
+FB_TEST_5320,Mất tiếng hoàn toàn khi chơi game,Audio_Sound,Performance_Lag
+FB_TEST_5321,Up xong là đồng hồ không báo thức đúng giờ,System_Apps,System_Apps
+FB_TEST_5322,Không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5323,Up xong là tại sao máy ở màn hình khởi động lâu thế?,Performance_Lag,System/UI
+FB_TEST_5324,Quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5325,Danh bạ bị trắng xóa không hiện tên,System_Apps,System_Apps
+FB_TEST_5326,Up xong là ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5327,"Pin trâu, máy mát, rất đáng để lên",Ambiguous_General,Battery_Heat
+FB_TEST_5328,Quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5329,Vào app Tin nhắn là bị văng ra,System_Apps,System_Apps
+FB_TEST_5330,Up xong là samsung nên xem lại bản cập nhật này,Ambiguous_General,Battery_Heat
+FB_TEST_5331,Up xong là bút s pen không sạc được pin,S-Pen_Accessories,Battery_Heat
+FB_TEST_5332,Máy chạy chậm chạp như rùa bò,Performance_Lag,Performance_Lag
+FB_TEST_5333,Up xong là máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5334,Vào app Tin nhắn là bị văng ra,System_Apps,System_Apps
+FB_TEST_5335,Up xong là cắm tai nghe vào máy không nhận diện được,Audio_Sound,Network/Connectivity
+FB_TEST_5336,Viết trên màn hình bị chậm (delay),S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5337,Không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5338,Sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5339,Bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5340,Sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5341,Camera góc rộng bị lỗi màu sắc,Camera,Camera
+FB_TEST_5342,Up xong là không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5343,"Up xong là sóng 4g chán quá, lúc hiện lúc mất",Network/Connectivity,Network/Connectivity
+FB_TEST_5344,Sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5345,Up xong là máy chạy chậm chạp như rùa bò,Performance_Lag,Performance_Lag
+FB_TEST_5346,Up xong là bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5347,"Up xong là pin trâu, máy mát, rất đáng để lên",Ambiguous_General,Battery_Heat
+FB_TEST_5348,Samsung nên xem lại bản cập nhật này,Ambiguous_General,Ambiguous_General
+FB_TEST_5349,Up xong là ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5350,Nút bấm trên bút không hoạt động,S-Pen_Accessories,Ambiguous_General
+FB_TEST_5351,Viết trên màn hình bị chậm (delay),S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5352,Up xong là không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5353,"Up xong là sóng 4g chán quá, lúc hiện lúc mất",Network/Connectivity,Network/Connectivity
+FB_TEST_5354,Up xong là lỗi font chữ tiếng việt ở thanh thông báo,System/UI,System/UI
+FB_TEST_5355,Up xong là máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5356,Up xong là tại sao máy ở màn hình khởi động lâu thế?,Performance_Lag,System/UI
+FB_TEST_5357,"Pin trâu, máy mát, rất đáng để lên",Ambiguous_General,Battery_Heat
+FB_TEST_5358,Quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5359,Dùng cực kỳ ức chế sau khi up firmware,Ambiguous_General,Network/Connectivity
+FB_TEST_5360,Vào app Tin nhắn là bị văng ra,System_Apps,System_Apps
+FB_TEST_5361,Up xong là giao diện one ui mới này giật quá,System/UI,System/UI
+FB_TEST_5362,Tại sao máy ở màn hình khởi động lâu thế?,Performance_Lag,System/UI
+FB_TEST_5363,Quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5364,Tại sao máy ở màn hình khởi động lâu thế?,Performance_Lag,System/UI
+FB_TEST_5365,Up xong là mở app camera mất tận 5 giây,Performance_Lag,System_Apps
+FB_TEST_5366,Samsung nên xem lại bản cập nhật này,Ambiguous_General,Ambiguous_General
+FB_TEST_5367,Up xong là sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5368,Up xong là máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5369,Up xong là bút s pen không sạc được pin,S-Pen_Accessories,Battery_Heat
+FB_TEST_5370,Camera góc rộng bị lỗi màu sắc,Camera,Camera
+FB_TEST_5371,Màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5372,Up xong là loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5373,Nút bấm trên bút không hoạt động,S-Pen_Accessories,Ambiguous_General
+FB_TEST_5374,Máy chạy chậm chạp như rùa bò,Performance_Lag,Performance_Lag
+FB_TEST_5375,Up xong là camera góc rộng bị lỗi màu sắc,Camera,Camera
+FB_TEST_5376,Tại sao máy ở màn hình khởi động lâu thế?,Performance_Lag,System/UI
+FB_TEST_5377,Danh bạ bị trắng xóa không hiện tên,System_Apps,System_Apps
+FB_TEST_5378,Up xong là loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5379,Mất tiếng hoàn toàn khi chơi game,Audio_Sound,Performance_Lag
+FB_TEST_5380,Up xong là sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5381,Bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5382,Đồng hồ không báo thức đúng giờ,System_Apps,System_Apps
+FB_TEST_5383,Không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5384,Sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5385,Up xong là không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5386,Up xong là giao diện one ui mới này giật quá,System/UI,System/UI
+FB_TEST_5387,Up xong là màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5388,Up xong là bút s pen không sạc được pin,S-Pen_Accessories,Battery_Heat
+FB_TEST_5389,"Sóng 4G chán quá, lúc hiện lúc mất",Network/Connectivity,Network/Connectivity
+FB_TEST_5390,Ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5391,"Up xong là sóng 4g chán quá, lúc hiện lúc mất",Network/Connectivity,Network/Connectivity
+FB_TEST_5392,Up xong là màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5393,Up xong là lỗi font chữ tiếng việt ở thanh thông báo,System/UI,System/UI
+FB_TEST_5394,Up xong là danh bạ bị trắng xóa không hiện tên,System_Apps,System_Apps
+FB_TEST_5395,Up xong là camera góc rộng bị lỗi màu sắc,Camera,Camera
+FB_TEST_5396,Up xong là đang dùng thì máy tự khởi động lại,Performance_Lag,Network/Connectivity
+FB_TEST_5397,Màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5398,Viết trên màn hình bị chậm (delay),S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5399,Up xong là lỗi font chữ tiếng việt ở thanh thông báo,System/UI,System/UI
+FB_TEST_5400,Up xong là giao diện one ui mới này giật quá,System/UI,System/UI
+FB_TEST_5401,Up xong là sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5402,Up xong là quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5403,Bút S Pen không sạc được pin,S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5404,Ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5405,Lỗi font chữ tiếng Việt ở thanh thông báo,System/UI,System/UI
+FB_TEST_5406,Up xong là vào app tin nhắn là bị văng ra,System_Apps,System_Apps
+FB_TEST_5407,Sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5408,Up xong là sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5409,Up xong là quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5410,Up xong là màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5411,Up xong là đồng hồ không báo thức đúng giờ,System_Apps,System_Apps
+FB_TEST_5412,Up xong là bút s pen không sạc được pin,S-Pen_Accessories,Battery_Heat
+FB_TEST_5413,Bút S Pen không sạc được pin,S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5414,Up xong là bút s pen không sạc được pin,S-Pen_Accessories,Battery_Heat
+FB_TEST_5415,Up xong là quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5416,Màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5417,Sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5418,Ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5419,Up xong là nút bấm trên bút không hoạt động,S-Pen_Accessories,Ambiguous_General
+FB_TEST_5420,Cắm tai nghe vào máy không nhận diện được,Audio_Sound,Network/Connectivity
+FB_TEST_5421,Sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5422,Up xong là quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5423,Up xong là camera góc rộng bị lỗi màu sắc,Camera,Camera
+FB_TEST_5424,Up xong là nhiệt độ báo quá cao phải dừng sạc,Battery_Heat,Battery_Heat
+FB_TEST_5425,Up xong là ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5426,Up xong là bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5427,Up xong là quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5428,Up xong là sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5429,Loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5430,Up xong là sụt 20% pin chỉ trong 1 tiếng xem video,Battery_Heat,Battery_Heat
+FB_TEST_5431,Up xong là cắm tai nghe vào máy không nhận diện được,Audio_Sound,Network/Connectivity
+FB_TEST_5432,Up xong là mất tiếng hoàn toàn khi chơi game,Audio_Sound,Battery_Heat
+FB_TEST_5433,Up xong là sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5434,Nút bấm trên bút không hoạt động,S-Pen_Accessories,Ambiguous_General
+FB_TEST_5435,Up xong là mất tiếng hoàn toàn khi chơi game,Audio_Sound,Battery_Heat
+FB_TEST_5436,Up xong là màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5437,"Sóng 4G chán quá, lúc hiện lúc mất",Network/Connectivity,Network/Connectivity
+FB_TEST_5438,Up xong là samsung nên xem lại bản cập nhật này,Ambiguous_General,Battery_Heat
+FB_TEST_5439,Bút S Pen không sạc được pin,S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5440,Up xong là loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5441,Up xong là ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5442,Up xong là không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5443,"Up xong là pin trâu, máy mát, rất đáng để lên",Ambiguous_General,Battery_Heat
+FB_TEST_5444,Nút bấm trên bút không hoạt động,S-Pen_Accessories,Ambiguous_General
+FB_TEST_5445,Up xong là lỗi font chữ tiếng việt ở thanh thông báo,System/UI,System/UI
+FB_TEST_5446,Up xong là quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5447,Sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5448,Up xong là mất tiếng hoàn toàn khi chơi game,Audio_Sound,Battery_Heat
+FB_TEST_5449,Camera góc rộng bị lỗi màu sắc,Camera,Camera
+FB_TEST_5450,Up xong là giao diện one ui mới này giật quá,System/UI,System/UI
+FB_TEST_5451,"Sóng 4G chán quá, lúc hiện lúc mất",Network/Connectivity,Network/Connectivity
+FB_TEST_5452,Máy nóng khi đang sạc,Battery_Heat,Battery_Heat
+FB_TEST_5453,Up xong là danh bạ bị trắng xóa không hiện tên,System_Apps,System_Apps
+FB_TEST_5454,Camera góc rộng bị lỗi màu sắc,Camera,Camera
+FB_TEST_5455,Camera góc rộng bị lỗi màu sắc,Camera,Camera
+FB_TEST_5456,Sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5457,Up xong là mất tiếng hoàn toàn khi chơi game,Audio_Sound,Battery_Heat
+FB_TEST_5458,Up xong là lỗi font chữ tiếng việt ở thanh thông báo,System/UI,System/UI
+FB_TEST_5459,Dùng cực kỳ ức chế sau khi up firmware,Ambiguous_General,Network/Connectivity
+FB_TEST_5460,Up xong là tại sao máy ở màn hình khởi động lâu thế?,Performance_Lag,System/UI
+FB_TEST_5461,"Pin trâu, máy mát, rất đáng để lên",Ambiguous_General,Battery_Heat
+FB_TEST_5462,Bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5463,Viết trên màn hình bị chậm (delay),S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5464,Up xong là đang dùng thì máy tự khởi động lại,Performance_Lag,Network/Connectivity
+FB_TEST_5465,Sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5466,Lỗi font chữ tiếng Việt ở thanh thông báo,System/UI,System/UI
+FB_TEST_5467,Bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5468,Không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5469,Bản build này quá nhiều lỗi vặt,Ambiguous_General,Ambiguous_General
+FB_TEST_5470,Nhiệt độ báo quá cao phải dừng sạc,Battery_Heat,Performance_Lag
+FB_TEST_5471,Up xong là sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5472,Không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5473,Loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5474,Up xong là ảnh chụp bị nhòe dù tay không rung,Camera,Camera
+FB_TEST_5475,Màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5476,Lỗi font chữ tiếng Việt ở thanh thông báo,System/UI,System/UI
+FB_TEST_5477,Tại sao máy ở màn hình khởi động lâu thế?,Performance_Lag,System/UI
+FB_TEST_5478,Up xong là tại sao máy ở màn hình khởi động lâu thế?,Performance_Lag,System/UI
+FB_TEST_5479,Up xong là danh bạ bị trắng xóa không hiện tên,System_Apps,System_Apps
+FB_TEST_5480,Mở app camera mất tận 5 giây,Performance_Lag,System_Apps
+FB_TEST_5481,Giao diện One UI mới này giật quá,System/UI,System/UI
+FB_TEST_5482,Nút bấm trên bút không hoạt động,S-Pen_Accessories,Ambiguous_General
+FB_TEST_5483,"Up xong là sóng 4g chán quá, lúc hiện lúc mất",Network/Connectivity,Network/Connectivity
+FB_TEST_5484,Up xong là sim 1 báo không có dịch vụ,Network/Connectivity,Network/Connectivity
+FB_TEST_5485,Up xong là không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5486,Bút S Pen không sạc được pin,S-Pen_Accessories,S-Pen_Accessories
+FB_TEST_5487,Up xong là samsung nên xem lại bản cập nhật này,Ambiguous_General,Battery_Heat
+FB_TEST_5488,Up xong là cắm tai nghe vào máy không nhận diện được,Audio_Sound,Network/Connectivity
+FB_TEST_5489,Loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5490,Up xong là đồng hồ không báo thức đúng giờ,System_Apps,System_Apps
+FB_TEST_5491,Up xong là màn hình khóa bị đơ không mở được,System/UI,System/UI
+FB_TEST_5492,Up xong là loa thoại nghe bị rè rè rất khó chịu,Audio_Sound,Audio_Sound
+FB_TEST_5493,Đang dùng thì máy tự khởi động lại,Performance_Lag,System/UI
+FB_TEST_5494,Up xong là máy chạy chậm chạp như rùa bò,Performance_Lag,Performance_Lag
+FB_TEST_5495,Up xong là quay video bị giật hình liên tục,Camera,Camera
+FB_TEST_5496,Không thể kết nối với wifi ở nhà dù đã reset,Network/Connectivity,Network/Connectivity
+FB_TEST_5497,"Pin trâu, máy mát, rất đáng để lên",Ambiguous_General,Battery_Heat
+FB_TEST_5498,Đang dùng thì máy tự khởi động lại,Performance_Lag,System/UI
+FB_TEST_5499,Up xong là camera góc rộng bị lỗi màu sắc,Camera,Camera
